@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: new-year-friend
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
-    healthCheckPath: /
