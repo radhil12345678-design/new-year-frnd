@@ -1,0 +1,13 @@
+{
+  "name": "new-year-secret-friend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secret Friend reveal website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
